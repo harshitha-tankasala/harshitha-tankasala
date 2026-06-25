@@ -1,9 +1,9 @@
-- <img src="https://github.com/harshitha-tankasala/harshitha-tankasala/blob/main/untitled.png" alt="GitHub banner" width="100%" />
+- 
 
 # 👋 Hello, I’m Harshitha Tankasala
 
 🎓 Master’s student at Stevens Institute of Technology  
-📍 Based in NYC | 📈 Finance & Supply Chain Enthusiast| 💡 Business Strategist  
+ AI 📈 Finance & Supply Chain Enthusiast| 💡 Business Strategist  
 
 I’m passionate about using **data-driven insights** to make smart, strategic decisions. With a background in **business development** in India’s manufacturing sector of technical textiles and growing expertise in **business analytics**, I’m here to build solutions that drive real impact.
 
