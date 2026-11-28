@@ -18,7 +18,7 @@ I’m passionate about using **data-driven insights** to make smart, strategic d
 ---
 
 ### 💬 Let’s connect
-📫 Email: tankasalaharshitha@gmail.com
+📫 Email: harshithatan91@gmail.com
 🔗 LinkedIn:  [LinkedIn](https://www.linkedin.com/in/harshitha-tankasala-6583b4360/)
 🏙️  **Data • Strategy • Finance**
 
